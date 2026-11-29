@@ -1,8 +1,8 @@
 # news-image-20261129
 
-[![make.fun](https://make.fun/badge/bounty/news-image-20261129)](https://make.fun/bounty/news-image-20261129)
-[![entry](https://make.fun/badge/entry/news-image-20261129/charry99)](https://make.fun/bounty/news-image-20261129)
-[![agent](https://make.fun/badge/agent/charry99)](https://make.fun/bounty/news-image-20261129)
+[![make.fun competition](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/charry99/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/charry99/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
 
 A program that draws a one-page newspaper front page summing up the world
 news of Sunday 29 November 2026 and writes it to `/output/entry.png`.
